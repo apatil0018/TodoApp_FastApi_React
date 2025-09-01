@@ -1,0 +1,17 @@
+npx create-react-app@latest frontend
+
+pip install fastapi uvicorn sqlalchemy pydantic
+
+uvicorn main:app --reload
+
+
+pip install python-jose passlib[bcrypt] fastapi[all]
+
+
+
+
+
+npm install @mui/material @emotion/react @emotion/styled
+
+
+npm install @mui/icons-material
